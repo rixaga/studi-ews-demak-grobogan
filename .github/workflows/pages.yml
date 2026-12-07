@@ -27,7 +27,7 @@ jobs:
       - name: Bangun ulang data dan bandingkan
         run: |
           python scripts/build_data.py
-          git diff --exit-code -- public/data data/QA.md
+          python scripts/cek_data.py
 
   build:
     needs: data

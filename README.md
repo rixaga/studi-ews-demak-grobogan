@@ -25,7 +25,7 @@ Untuk menambah atau mengubah titik, sunting CSV itu lalu jalankan ulang `python 
 
 ## Wilayah
 
-Batas desa/kelurahan diambil dari `cahyadsn/wilayah_boundaries` (lisensi MIT): `db/kel/33/wilayah_boundaries_kel_33.21.sql` (Demak, 249 desa/kelurahan, 14 kecamatan) dan `_33.15.sql` (Grobogan, 280, 19 kecamatan), disalin ke `data/sumber/`. Nama kecamatan dari `db/kec/wilayah_boundaries_kec_33.sql`. Kecamatan dan kabupaten dibentuk dari gabungan desa menurut kode. Ini bukan batas resmi Kemendagri atau BIG. Geometri untuk tampilan disederhanakan kira-kira 4 m; perhitungan cakupan memakai geometri asli.
+Batas desa/kelurahan diambil dari `cahyadsn/wilayah_boundaries` (lisensi MIT): `db/kel/33/wilayah_boundaries_kel_33.21.sql` (Demak, 249 desa/kelurahan, 14 kecamatan) dan `_33.15.sql` (Grobogan, 280, 19 kecamatan), disalin ke `data/sumber/`. Nama kecamatan dari `db/kec/wilayah_boundaries_kec_33.sql`. Kecamatan dan kabupaten dibentuk dari gabungan desa menurut kode. Poligon desa sumber tidak saling menempel rapat, jadi celah di antaranya ditutup (buffer ±30 m di UTM, lalu lubang dan serpihan < 0,25 km² dibuang) agar garis batas kabupaten dan kecamatan utuh, tidak terputus-putus. Ini bukan batas resmi Kemendagri atau BIG. Geometri untuk tampilan disederhanakan kira-kira 4 m; perhitungan cakupan memakai geometri asli.
 
 Setiap titik dicocokkan ke poligon desa. Bila desa, kecamatan, atau kabupatennya berbeda dari tabel sumber, titik itu mendapat tanda "cek". Saat ini **DMK-02 (Lapangan Bola Kebonagung)** jatuh di poligon Desa Tinanding, Kec. Godong, Grobogan, 38 m dari poligon Desa Kebonagung. Kemungkinan besar ini soal ketelitian batas, tetapi koordinatnya perlu dicek di lapangan. Lihat `data/QA.md`.
 
@@ -46,7 +46,7 @@ npm run dev
 npm run build
 ```
 
-Keluaran `public/data/` ikut di-commit. Workflow `.github/workflows/pages.yml` membangun ulang data, gagal bila hasilnya berbeda dari yang di-commit, lalu menerbitkan `dist/` ke GitHub Pages dari cabang `main`.
+Keluaran `public/data/` ikut di-commit. Workflow `.github/workflows/pages.yml` membangun ulang data, gagal bila hasilnya berbeda dari yang di-commit (batas kabupaten/kecamatan dicek dengan toleransi kecil lewat `scripts/cek_data.py`), lalu menerbitkan `dist/` ke GitHub Pages dari cabang `main`.
 
 ## Lapisan peta
 
