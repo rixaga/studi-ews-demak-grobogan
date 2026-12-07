@@ -173,6 +173,10 @@ function tambah(layer: maplibregl.LayerSpecification): void {
 }
 
 function pasangLapisan(): void {
+  // Garis batas administrasi peta dasar (merah marun putus-putus) mirip batas kita; disembunyikan.
+  for (const l of map.getStyle().layers) {
+    if ((l as { "source-layer"?: string })["source-layer"] === "boundary") map.setLayoutProperty(l.id, "visibility", "none");
+  }
   if (!map.hasImage("ikon-sirine")) map.addImage("ikon-sirine", keImageData(ikonSirene), { pixelRatio: 2 });
   map.addSource("inarisk", { type: "raster", tiles: [INARISK_URL], tileSize: 256, attribution: "Indeks Bahaya Banjir © BNPB InaRISK" });
   map.addSource("kabupaten", { type: "geojson", data: kabupaten });
@@ -211,8 +215,14 @@ function pasangLapisan(): void {
     id: "ews-kec", type: "line", source: "kecamatan",
     paint: { "line-color": "#111111", "line-width": ["interpolate", ["linear"], ["zoom"], 9, 1.2, 15, 2.8], "line-dasharray": [6, 3] },
   });
-  tambah({ id: "ews-kota-selubung", type: "line", source: "kabupaten", paint: { "line-color": "#fff", "line-width": 5, "line-opacity": 0.8 } });
-  tambah({ id: "ews-kota", type: "line", source: "kabupaten", paint: { "line-color": "#8E2430", "line-width": ["interpolate", ["linear"], ["zoom"], 8, 2.5, 13, 4.5] } });
+  tambah({
+    id: "ews-kota-selubung", type: "line", source: "kabupaten", layout: { "line-join": "round" },
+    paint: { "line-color": "#fff", "line-width": ["interpolate", ["linear"], ["zoom"], 8, 7, 13, 11], "line-opacity": 0.9 },
+  });
+  tambah({
+    id: "ews-kota", type: "line", source: "kabupaten", layout: { "line-join": "round" },
+    paint: { "line-color": "#B0002A", "line-width": ["interpolate", ["linear"], ["zoom"], 8, 3.5, 13, 6] },
+  });
   tambah({
     id: "ews-kel-label", type: "symbol", source: "desa", minzoom: 12.5,
     layout: { "text-field": ["get", "desa"], "text-font": ["Noto Sans Italic"], "text-size": 11, "text-padding": 6 },
@@ -251,6 +261,7 @@ function setelBasemap(pilihan: string): void {
   const satelit = pilihan !== "jalan";
   for (const l of map.getStyle().layers) {
     if (LAPISAN_KAMI.includes(l.id) || l.id === "citra" || l.id === "citra-ref") continue;
+    if ((l as { "source-layer"?: string })["source-layer"] === "boundary") continue;
     map.setLayoutProperty(l.id, "visibility", satelit ? "none" : "visible");
   }
   if (!map.getSource("citra")) {
