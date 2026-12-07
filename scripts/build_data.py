@@ -27,7 +27,7 @@ import warnings
 from pathlib import Path
 
 from pyproj import Transformer
-from shapely.geometry import Point, mapping, shape
+from shapely.geometry import Point, Polygon, mapping, shape
 from shapely.ops import transform, unary_union
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -97,6 +97,17 @@ def tampil(geom):
     return bulat(geom.simplify(SIMPLIFY_DERAJAT, preserve_topology=True), 5)
 
 
+def rapatkan(geoms) -> object:
+    """Gabung poligon desa tanpa celah: poligon sumber tidak saling menempel rapat, jadi union
+    biasa meninggalkan ribuan lubang kecil yang tergambar sebagai garis batas palsu. Celah ditutup
+    dengan buffer +/- di UTM (30 m), lalu lubang dan serpihan kecil dibuang."""
+    g = transform(ke_utm, unary_union(geoms)).buffer(30, join_style="mitre").buffer(-30, join_style="mitre")
+    bagian = [g] if g.geom_type == "Polygon" else list(g.geoms)
+    bersih = [Polygon(p.exterior, [r for r in p.interiors if Polygon(r).area > 250_000])
+              for p in bagian if p.area > 250_000]
+    return transform(ke_wgs, unary_union(bersih)).buffer(0)
+
+
 def main() -> int:
     # --- wilayah ---
     desa = []
@@ -121,10 +132,10 @@ def main() -> int:
     for kode in sorted({k["kode_kec"] for k in desa}):
         anggota = [k for k in desa if k["kode_kec"] == kode]
         kecamatan.append({"kode": kode, "kecamatan": KECAMATAN[kode], "kabupaten": anggota[0]["kabupaten"],
-                          "geom": unary_union([k["geom"] for k in anggota]).buffer(0)})
+                          "geom": rapatkan([k["geom"] for k in anggota])})
     kabupaten = [
         {"kode": kode, "kabupaten": nama,
-         "geom": unary_union([k["geom"] for k in kecamatan if k["kode"].startswith(kode)]).buffer(0)}
+         "geom": rapatkan([k["geom"] for k in desa if k["kode"].startswith(kode)])}
         for kode, nama in KABUPATEN.items()
     ]
 
