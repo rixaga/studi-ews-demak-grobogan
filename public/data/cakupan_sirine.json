@@ -1,0 +1,430 @@
+{
+ "metode": "Radius 1 km di UTM 49S. Penduduk desa dianggap rata di poligonnya (porsi luas). Total gabungan memakai union radius.",
+ "ada_penduduk": false,
+ "sumber_penduduk": [],
+ "gabungan": {
+  "luas_km2": 23.786,
+  "desa_tercakup": 30,
+  "penduduk_tercover": null
+ },
+ "kabupaten": {
+  "Demak": {
+   "luas_km2": 11.224,
+   "desa_tercakup": 14,
+   "penduduk_tercover": null,
+   "sirene": 4,
+   "jumlah_desa": 249
+  },
+  "Grobogan": {
+   "luas_km2": 12.562,
+   "desa_tercakup": 16,
+   "penduduk_tercover": null,
+   "sirene": 4,
+   "jumlah_desa": 280
+  }
+ },
+ "sirine": [
+  {
+   "id": "DMK-01",
+   "nama": "Sirene Tlogoweru",
+   "kabupaten": "Demak",
+   "luas_wilayah_km2": 3.14,
+   "penduduk_tercover": null,
+   "desa": [
+    {
+     "kode": "33.21.03.2006",
+     "desa": "Tlogoweru",
+     "jenis": "Desa",
+     "kecamatan": "Guntur",
+     "kabupaten": "Demak",
+     "luas_irisan_km2": 1.858,
+     "porsi_desa": 0.5539,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.21.03.2007",
+     "desa": "Bogosari",
+     "jenis": "Desa",
+     "kecamatan": "Guntur",
+     "kabupaten": "Demak",
+     "luas_irisan_km2": 0.795,
+     "porsi_desa": 0.1171,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.21.02.2012",
+     "desa": "Pundenarum",
+     "jenis": "Desa",
+     "kecamatan": "Karangawen",
+     "kabupaten": "Demak",
+     "luas_irisan_km2": 0.487,
+     "porsi_desa": 0.1031,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    }
+   ]
+  },
+  {
+   "id": "DMK-02",
+   "nama": "Sirene Kebonagung",
+   "kabupaten": "Demak",
+   "luas_wilayah_km2": 3.142,
+   "penduduk_tercover": null,
+   "desa": [
+    {
+     "kode": "33.21.14.2002",
+     "desa": "Kebonagung",
+     "jenis": "Desa",
+     "kecamatan": "Kebonagung",
+     "kabupaten": "Demak",
+     "luas_irisan_km2": 1.018,
+     "porsi_desa": 0.3051,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.15.16.2014",
+     "desa": "Tinanding",
+     "jenis": "Desa",
+     "kecamatan": "Godong",
+     "kabupaten": "Grobogan",
+     "luas_irisan_km2": 0.873,
+     "porsi_desa": 0.3107,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.15.17.2016",
+     "desa": "Baturagung",
+     "jenis": "Desa",
+     "kecamatan": "Gubug",
+     "kabupaten": "Grobogan",
+     "luas_irisan_km2": 0.848,
+     "porsi_desa": 0.1856,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.15.16.2015",
+     "desa": "Manggarmas",
+     "jenis": "Desa",
+     "kecamatan": "Godong",
+     "kabupaten": "Grobogan",
+     "luas_irisan_km2": 0.403,
+     "porsi_desa": 0.0975,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    }
+   ]
+  },
+  {
+   "id": "DMK-03",
+   "nama": "Sirene Sarimulyo",
+   "kabupaten": "Demak",
+   "luas_wilayah_km2": 3.142,
+   "penduduk_tercover": null,
+   "desa": [
+    {
+     "kode": "33.21.14.2011",
+     "desa": "Sarimulyo",
+     "jenis": "Desa",
+     "kecamatan": "Kebonagung",
+     "kabupaten": "Demak",
+     "luas_irisan_km2": 2.442,
+     "porsi_desa": 0.7422,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.15.17.2020",
+     "desa": "Ringinharjo",
+     "jenis": "Desa",
+     "kecamatan": "Gubug",
+     "kabupaten": "Grobogan",
+     "luas_irisan_km2": 0.474,
+     "porsi_desa": 0.1146,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.21.14.2009",
+     "desa": "Tlogosih",
+     "jenis": "Desa",
+     "kecamatan": "Kebonagung",
+     "kabupaten": "Demak",
+     "luas_irisan_km2": 0.123,
+     "porsi_desa": 0.0283,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.21.14.2012",
+     "desa": "Solowire",
+     "jenis": "Desa",
+     "kecamatan": "Kebonagung",
+     "kabupaten": "Demak",
+     "luas_irisan_km2": 0.092,
+     "porsi_desa": 0.0368,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.21.14.2010",
+     "desa": "Prigi",
+     "jenis": "Desa",
+     "kecamatan": "Kebonagung",
+     "kabupaten": "Demak",
+     "luas_irisan_km2": 0.011,
+     "porsi_desa": 0.0056,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    }
+   ]
+  },
+  {
+   "id": "DMK-04",
+   "nama": "Sirene Kebonbatur",
+   "kabupaten": "Demak",
+   "luas_wilayah_km2": 1.799,
+   "penduduk_tercover": null,
+   "desa": [
+    {
+     "kode": "33.21.01.2002",
+     "desa": "Kebonbatur",
+     "jenis": "Desa",
+     "kecamatan": "Mranggen",
+     "kabupaten": "Demak",
+     "luas_irisan_km2": 0.99,
+     "porsi_desa": 0.2001,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.21.01.2007",
+     "desa": "Batursari",
+     "jenis": "Desa",
+     "kecamatan": "Mranggen",
+     "kabupaten": "Demak",
+     "luas_irisan_km2": 0.809,
+     "porsi_desa": 0.1186,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    }
+   ]
+  },
+  {
+   "id": "GRB-01",
+   "nama": "Sirene Gubug",
+   "kabupaten": "Grobogan",
+   "luas_wilayah_km2": 3.143,
+   "penduduk_tercover": null,
+   "desa": [
+    {
+     "kode": "33.15.17.2014",
+     "desa": "Gubug",
+     "jenis": "Desa",
+     "kecamatan": "Gubug",
+     "kabupaten": "Grobogan",
+     "luas_irisan_km2": 1.37,
+     "porsi_desa": 0.3097,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.15.17.2012",
+     "desa": "Kuwaron",
+     "jenis": "Desa",
+     "kecamatan": "Gubug",
+     "kabupaten": "Grobogan",
+     "luas_irisan_km2": 0.71,
+     "porsi_desa": 0.1716,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.15.17.2015",
+     "desa": "Pranten",
+     "jenis": "Desa",
+     "kecamatan": "Gubug",
+     "kabupaten": "Grobogan",
+     "luas_irisan_km2": 0.551,
+     "porsi_desa": 0.3209,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.21.14.2001",
+     "desa": "Pilangwetan",
+     "jenis": "Desa",
+     "kecamatan": "Kebonagung",
+     "kabupaten": "Demak",
+     "luas_irisan_km2": 0.294,
+     "porsi_desa": 0.1443,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.15.17.2009",
+     "desa": "Kemiri",
+     "jenis": "Desa",
+     "kecamatan": "Gubug",
+     "kabupaten": "Grobogan",
+     "luas_irisan_km2": 0.218,
+     "porsi_desa": 0.0894,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    }
+   ]
+  },
+  {
+   "id": "GRB-02",
+   "nama": "Sirene Cingkrong",
+   "kabupaten": "Grobogan",
+   "luas_wilayah_km2": 3.141,
+   "penduduk_tercover": null,
+   "desa": [
+    {
+     "kode": "33.15.13.2015",
+     "desa": "Cingkrong",
+     "jenis": "Desa",
+     "kecamatan": "Purwodadi",
+     "kabupaten": "Grobogan",
+     "luas_irisan_km2": 3.04,
+     "porsi_desa": 0.4699,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.15.03.2015",
+     "desa": "Karangpahing",
+     "jenis": "Desa",
+     "kecamatan": "Penawangan",
+     "kabupaten": "Grobogan",
+     "luas_irisan_km2": 0.088,
+     "porsi_desa": 0.0288,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.15.03.2014",
+     "desa": "Kluwan",
+     "jenis": "Desa",
+     "kecamatan": "Penawangan",
+     "kabupaten": "Grobogan",
+     "luas_irisan_km2": 0.013,
+     "porsi_desa": 0.0032,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    }
+   ]
+  },
+  {
+   "id": "GRB-03",
+   "nama": "Sirene Kuripan",
+   "kabupaten": "Grobogan",
+   "luas_wilayah_km2": 3.141,
+   "penduduk_tercover": null,
+   "desa": [
+    {
+     "kode": "33.15.13.1013",
+     "desa": "Kuripan",
+     "jenis": "Kelurahan",
+     "kecamatan": "Purwodadi",
+     "kabupaten": "Grobogan",
+     "luas_irisan_km2": 2.506,
+     "porsi_desa": 0.4051,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.15.14.2001",
+     "desa": "Menduran",
+     "jenis": "Desa",
+     "kecamatan": "Brati",
+     "kabupaten": "Grobogan",
+     "luas_irisan_km2": 0.633,
+     "porsi_desa": 0.1077,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.15.13.1012",
+     "desa": "Purwodadi",
+     "jenis": "Kelurahan",
+     "kecamatan": "Purwodadi",
+     "kabupaten": "Grobogan",
+     "luas_irisan_km2": 0.002,
+     "porsi_desa": 0.0005,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    }
+   ]
+  },
+  {
+   "id": "GRB-04",
+   "nama": "Sirene Kalongan",
+   "kabupaten": "Grobogan",
+   "luas_wilayah_km2": 3.138,
+   "penduduk_tercover": null,
+   "desa": [
+    {
+     "kode": "33.15.13.1004",
+     "desa": "Kalongan",
+     "jenis": "Kelurahan",
+     "kecamatan": "Purwodadi",
+     "kabupaten": "Grobogan",
+     "luas_irisan_km2": 2.04,
+     "porsi_desa": 0.6702,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.15.13.1003",
+     "desa": "Danyang",
+     "jenis": "Kelurahan",
+     "kecamatan": "Purwodadi",
+     "kabupaten": "Grobogan",
+     "luas_irisan_km2": 0.53,
+     "porsi_desa": 0.1524,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.15.13.2005",
+     "desa": "Ngraji",
+     "jenis": "Desa",
+     "kecamatan": "Purwodadi",
+     "kabupaten": "Grobogan",
+     "luas_irisan_km2": 0.381,
+     "porsi_desa": 0.0682,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.15.04.2011",
+     "desa": "Krangganharjo",
+     "jenis": "Desa",
+     "kecamatan": "Toroh",
+     "kabupaten": "Grobogan",
+     "luas_irisan_km2": 0.106,
+     "porsi_desa": 0.0257,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    },
+    {
+     "kode": "33.15.04.2013",
+     "desa": "Tambirejo",
+     "jenis": "Desa",
+     "kecamatan": "Toroh",
+     "kabupaten": "Grobogan",
+     "luas_irisan_km2": 0.081,
+     "porsi_desa": 0.0127,
+     "penduduk_desa": null,
+     "penduduk_tercover": null
+    }
+   ]
+  }
+ ]
+}

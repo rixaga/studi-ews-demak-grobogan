@@ -1,0 +1,246 @@
+{
+ "type": "FeatureCollection",
+ "crs_catatan": "WGS84 (EPSG:4326), dari kolom X/Y list calon sirene Demak & Grobogan.",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "DMK-01",
+   "properties": {
+    "id": "DMK-01",
+    "jenis": "sirine",
+    "nama": "Sirene Tlogoweru",
+    "kabupaten": "Demak",
+    "kecamatan": "Guntur",
+    "desa": "Tlogoweru",
+    "desa_poligon": "Tlogoweru",
+    "jenis_desa_poligon": "Desa",
+    "kecamatan_poligon": "Guntur",
+    "lokasi": "Lahan Madrasah",
+    "lon": 110.612664,
+    "lat": -7.007527,
+    "cek_wilayah": "",
+    "sirene_terdekat": "Sirene Gubug",
+    "jarak_sirene_terdekat_km": 7.82,
+    "jumlah_desa_1km": 3,
+    "penduduk_tercover": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.612664,
+     -7.007527
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "DMK-02",
+   "properties": {
+    "id": "DMK-02",
+    "jenis": "sirine",
+    "nama": "Sirene Kebonagung",
+    "kabupaten": "Demak",
+    "kecamatan": "Kebonagung",
+    "desa": "Kebonagung",
+    "desa_poligon": "Tinanding",
+    "jenis_desa_poligon": "Desa",
+    "kecamatan_poligon": "Godong",
+    "lokasi": "Lapangan Bola Kebonagung",
+    "lon": 110.6926505,
+    "lat": -7.022763,
+    "cek_wilayah": "Kecamatan pada tabel Kebonagung, poligon Godong; desa pada tabel Kebonagung, poligon Tinanding; kabupaten pada tabel Demak, poligon Grobogan; titik berjarak 38 m dari poligon Desa Kebonagung (Kec. Kebonagung), kemungkinan karena ketelitian batas.",
+    "sirene_terdekat": "Sirene Sarimulyo",
+    "jarak_sirene_terdekat_km": 3.61,
+    "jumlah_desa_1km": 4,
+    "penduduk_tercover": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.6926505,
+     -7.022763
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "DMK-03",
+   "properties": {
+    "id": "DMK-03",
+    "jenis": "sirine",
+    "nama": "Sirene Sarimulyo",
+    "kabupaten": "Demak",
+    "kecamatan": "Kebonagung",
+    "desa": "Sarimulyo",
+    "desa_poligon": "Sarimulyo",
+    "jenis_desa_poligon": "Desa",
+    "kecamatan_poligon": "Kebonagung",
+    "lokasi": "Lapangan Desa",
+    "lon": 110.68361,
+    "lat": -6.991411,
+    "cek_wilayah": "",
+    "sirene_terdekat": "Sirene Kebonagung",
+    "jarak_sirene_terdekat_km": 3.61,
+    "jumlah_desa_1km": 5,
+    "penduduk_tercover": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.68361,
+     -6.991411
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "DMK-04",
+   "properties": {
+    "id": "DMK-04",
+    "jenis": "sirine",
+    "nama": "Sirene Kebonbatur",
+    "kabupaten": "Demak",
+    "kecamatan": "Mranggen",
+    "desa": "Kebonbatur",
+    "desa_poligon": "Kebonbatur",
+    "jenis_desa_poligon": "Desa",
+    "kecamatan_poligon": "Mranggen",
+    "lokasi": "Perum Arion 5",
+    "lon": 110.485441,
+    "lat": -7.047362,
+    "cek_wilayah": "",
+    "sirene_terdekat": "Sirene Tlogoweru",
+    "jarak_sirene_terdekat_km": 14.73,
+    "jumlah_desa_1km": 2,
+    "penduduk_tercover": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.485441,
+     -7.047362
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "GRB-01",
+   "properties": {
+    "id": "GRB-01",
+    "jenis": "sirine",
+    "nama": "Sirene Gubug",
+    "kabupaten": "Grobogan",
+    "kecamatan": "Gubug",
+    "desa": "Gubug",
+    "desa_poligon": "Gubug",
+    "jenis_desa_poligon": "Desa",
+    "kecamatan_poligon": "Gubug",
+    "lokasi": "Kantor Kecamatan Gubug",
+    "lon": 110.665847,
+    "lat": -7.054195,
+    "cek_wilayah": "",
+    "sirene_terdekat": "Sirene Kebonagung",
+    "jarak_sirene_terdekat_km": 4.56,
+    "jumlah_desa_1km": 5,
+    "penduduk_tercover": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.665847,
+     -7.054195
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "GRB-02",
+   "properties": {
+    "id": "GRB-02",
+    "jenis": "sirine",
+    "nama": "Sirene Cingkrong",
+    "kabupaten": "Grobogan",
+    "kecamatan": "Purwodadi",
+    "desa": "Cingkrong",
+    "desa_poligon": "Cingkrong",
+    "jenis_desa_poligon": "Desa",
+    "kecamatan_poligon": "Purwodadi",
+    "lokasi": "Halaman Kantor Desa Cingkrong",
+    "lon": 110.8675871,
+    "lat": -7.0837554,
+    "cek_wilayah": "",
+    "sirene_terdekat": "Sirene Kuripan",
+    "jarak_sirene_terdekat_km": 3.54,
+    "jumlah_desa_1km": 3,
+    "penduduk_tercover": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.8675871,
+     -7.0837554
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "GRB-03",
+   "properties": {
+    "id": "GRB-03",
+    "jenis": "sirine",
+    "nama": "Sirene Kuripan",
+    "kabupaten": "Grobogan",
+    "kecamatan": "Purwodadi",
+    "desa": "Kuripan",
+    "desa_poligon": "Kuripan",
+    "jenis_desa_poligon": "Kelurahan",
+    "kecamatan_poligon": "Purwodadi",
+    "lokasi": "Halaman Belakang Kantor Kelurahan Kuripan",
+    "lon": 110.899416,
+    "lat": -7.080101,
+    "cek_wilayah": "",
+    "sirene_terdekat": "Sirene Cingkrong",
+    "jarak_sirene_terdekat_km": 3.54,
+    "jumlah_desa_1km": 3,
+    "penduduk_tercover": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.899416,
+     -7.080101
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "GRB-04",
+   "properties": {
+    "id": "GRB-04",
+    "jenis": "sirine",
+    "nama": "Sirene Kalongan",
+    "kabupaten": "Grobogan",
+    "kecamatan": "Purwodadi",
+    "desa": "Kalongan",
+    "desa_poligon": "Kalongan",
+    "jenis_desa_poligon": "Kelurahan",
+    "kecamatan_poligon": "Purwodadi",
+    "lokasi": "Kantor Kelurahan Kalongan",
+    "lon": 110.9168077,
+    "lat": -7.1120764,
+    "cek_wilayah": "",
+    "sirene_terdekat": "Sirene Kuripan",
+    "jarak_sirene_terdekat_km": 4.02,
+    "jumlah_desa_1km": 5,
+    "penduduk_tercover": null
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     110.9168077,
+     -7.1120764
+    ]
+   }
+  }
+ ]
+}
